@@ -3,10 +3,10 @@
 Die Herausforderung ist, wie man die digitalen Resourcen (Source Code/ Vorlagen)
 zentral verwalten und (gruppenintern) bereitstellen kann.
 
---> Einfacher Zugriff
---> Einfaches Updaten/Erweitern/Managen
---> Versionskontrolle
---> Bug/Issue tracking
+* Einfacher Zugriff
+* Einfaches Updaten/Erweitern/Managen
+* Versionskontrolle
+* Bug/Issue tracking
 
 
 Getting Started
