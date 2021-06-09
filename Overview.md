@@ -1,8 +1,8 @@
 * Labor
    * SOP
-       *Assay Validierung
+       * Assay Validierung
 * Guide Laborbuch
-    Sicherheitsanweisungen
+ * Sicherheitsanweisungen
     Geräteanweisungen
     Chemikalienlisten
     HIWIs
