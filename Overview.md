@@ -1,3 +1,12 @@
+* LINKS und Getting Started
+   * WIKI
+   * GIT
+   * Zugang Drucker
+   * Netzwerkzugang BPT
+   * Netzwerkzugang S3
+   * IP_Liste
+   * MPI Zugang
+   * LINK VPN Uni
 * Labor
    * SOP
    * Assay Validierung
@@ -6,7 +15,11 @@
    * Geräteanweisungen
    * Chemikalienlisten
    * HIWIs
-     
+   * Wartungen
+     * Wartung
+     * Unfallberichte
+     * Tiefkühlschrank
+     * Stammübersicht	   
 * Mitarbeiter
    * Einführungszettel
    * Studenten
@@ -17,14 +30,38 @@
    * PhDs
      * Rückmeldung PhD
      * Meeting mit Reichl
+     * Link: Prüfungsordnung
+     * Verteidigungen (Hut, Urkunde, Konzept)
 * Wissenschaftliches Arbeiten
    * Abstract
    * Konferenz-Poster
    * Konferenz-Vortrag
    * Gutachten Paper
    * Gutachten Abschlussarbeit
-    
+   * Word Template Abschlussarbeit
+   * LATEX Template Abschlussarbeit
+   * Sammlung Abschlussarbeiten
+   * Journalclub
 * Schulungsmaterialien
    * Writers Workshop
    * StudentInfo_MD_engl_V1.7_271109 (English)
-
+   * EndNote
+   * Grant Proposal Writing
+   * Projektmanagement
+   * Metagenomics
+* Projektmanagement
+   * Struktur Neues Projekt
+   * Projektplan
+   * Meldung des Projektes
+   * Stellenausschreibung (Stelle, Abschlussarbeit)
+* Software
+   * LINK MPA
+   * LINK Statistik mit R
+   * LINK PAST4
+   * LINK KRONA
+   * CHORD PACKAGE
+* Öffentlichkeitsarbeit und SOziales
+   * Lange Nacht der Wissenschaft
+   * Campusdays
+   * Studiengang
+   * IVT Grillfest
