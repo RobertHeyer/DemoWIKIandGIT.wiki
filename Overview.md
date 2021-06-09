@@ -1,8 +1,7 @@
 * LINKS und Getting Started
-   * WIKI
-   * GIT
-   * MAINTENANCE WIKI und GIT
-   * Sicherheit GIT
+   * [WIKI](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/WIKI)
+   * [GIT](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/GITHUB)
+   * MAINTENANCE, Sicherheit  WIKI und GIT
    * Zugang Drucker
    * Netzwerkzugang BPT
    * Netzwerkzugang S3
