@@ -1,8 +1,8 @@
 # Journalclub Vortrag
 
-WIKI [WIKI](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/WIKI)
-GIT
-GROUP
-LANDING PAGE
+[WIKI](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/WIKI)
+[GIT](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/GITHUB)
+[GROUP](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/Overview)
+
 
 
