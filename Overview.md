@@ -1,6 +1,6 @@
 * LINKS und Getting Started
    * About the Group WIKI[WIKI](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/WIKI)
-   * ABOUT the Group GIT and how to get access [GIT](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/GITHUB)
+   * About the Group GIT and how to get access [GIT](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/GITHUB)
    * MAINTENANCE, Sicherheit  WIKI und GIT [goto](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/Umsetzung)
    * Zugang Drucker
    * Netzwerkzugang BPT
