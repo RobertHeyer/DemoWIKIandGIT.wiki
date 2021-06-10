@@ -9,4 +9,8 @@
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 # Concept of the GUT
+* Commit - committing is the process which records changes in the repository. ...
+* Push - pushing sends the recent commit history from your local repository up to GitHub. ...
+* Pull - a pull grabs any changes from the GitHub repository and merges them into your local repository.
+
 ![Concept of the WIKI](https://github.com/RobertHeyer/DemoWIKIandGIT/blob/main/BILDER/GIT.png)
