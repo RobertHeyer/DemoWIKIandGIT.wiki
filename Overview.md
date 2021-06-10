@@ -61,7 +61,7 @@
    * LINK PAST4
    * LINK KRONA
    * CHORD PACKAGE
-* Öffentlichkeitsarbeit und SOziales
+* Öffentlichkeitsarbeit und Soziales
    * Lange Nacht der Wissenschaft
    * Campusdays
    * Studiengang
