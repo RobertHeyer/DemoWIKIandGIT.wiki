@@ -9,11 +9,10 @@ zentral verwalten und (gruppenintern) bereitstellen kann.
 * Bug/Issue tracking
 
 #Lösung
-
-
+* Kombination von WIKI und GIT 
 * WIKI für Wissensmanagement ([siehe](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/WIKI))
 * GIT für Organization und Verwaltung von Dokumenten ([siehe](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/GITHUB))
-* [GROUP](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/Overview)
+* Mögliches Gruppenwiki [siehe](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/Overview)
 
 
 
