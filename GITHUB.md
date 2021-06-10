@@ -1,7 +1,11 @@
+
+# Install Local Git tool to access the Git
+* GIT ist ein netzbasierter Dienst zur Versionsverwaltung für Software-Entwicklungsprojekte.
+* Ähnliche Dienste sind GitLab, GitHub, Bitbucket 
+* Get lokal GIT Client z.B. [TortoiseGit](https://tortoisegit.org/)
+
 Getting Started
-	Was ist GIT?
-		GIT ist ein netzbasierter Dienst zur Versionsverwaltung für Software-Entwicklungsprojekte.
-		Ähnliche Dienste sind GitLab, GitHub, Bitbucket 
+
 		Repro
 		Einführung?
 		PULL, Commit und Push?
