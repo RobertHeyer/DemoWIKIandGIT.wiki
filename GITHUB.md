@@ -7,3 +7,6 @@
 * Security Issues (future need tokens/SSH) or local Version
 		
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
+# Concept of the GUT
+![Concept of the WIKI](https://github.com/RobertHeyer/DemoWIKIandGIT/blob/main/BILDER/GIT.png)
