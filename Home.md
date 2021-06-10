@@ -8,7 +8,7 @@ zentral verwalten und (gruppenintern) bereitstellen kann.
 * Versionskontrolle
 * Bug/Issue tracking
 
-#Lösung
+# Lösung
 * Kombination von WIKI und GIT 
 * WIKI für Wissensmanagement ([siehe](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/WIKI))
 * GIT für Organization und Verwaltung von Dokumenten ([siehe](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/GITHUB))
