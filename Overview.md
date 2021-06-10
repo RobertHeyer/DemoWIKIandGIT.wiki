@@ -11,7 +11,7 @@
    * Backup und Recovery der Daten
 
 * Labor
-   * SOP
+   * SOPs [Beispiel SOP](https://github.com/RobertHeyer/DemoWIKIandGIT/blob/main/SOPs/2.3%20Arbeitsanweisung_Phenolextraktion%20mit%20Kugelm%C3%BChle%20Version%209_05-2020.docx)
    * Assay Validierung
    * Guide Laborbuch
    * Sicherheitsanweisungen
