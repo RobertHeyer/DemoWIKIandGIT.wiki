@@ -3,13 +3,7 @@
 * GIT ist ein netzbasierter Dienst zur Versionsverwaltung für Software-Entwicklungsprojekte.
 * Ähnliche Dienste sind GitLab, GitHub, Bitbucket 
 * Get lokal GIT Client z.B. [TortoiseGit](https://tortoisegit.org/)
-
-Getting Started
-
-		Repro
-		Einführung?
-		PULL, Commit und Push?
-		Architekture
-		Datentransfer
+* GITHUB und GITLAB support WIKI
+* Security Issues (future need tokens/SSH) or local Version
 		
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
