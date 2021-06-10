@@ -6,4 +6,4 @@ Das Ziel ist häufig, Erfahrung und Wissen gemeinschaftlich zu sammeln (kollekti
 
 Markdown ist eine vereinfachte Auszeichnungssprache. Als Auszeichnungselemente wurden daher vor allem Auszeichnungsarten verwendet, die in Plain text und E-Mails üblich sind.  Eine Markdown-Konvertierungssoftware wandelt Text in gültiges und W3C-konformes XHTML um. Die Referenzimplementierung in Perl steht unter einer BSD-artigen Lizenz. Weiter sind inzwischen Implementierungen in den gängigsten Programmiersprachen wie PHP[3], Python[4] oder JavaScript[5] sowie R verfügbar. 
 
-![CheatSheat](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+Link zu [CheatSheat](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
