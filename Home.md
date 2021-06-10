@@ -14,5 +14,9 @@ zentral verwalten und (gruppenintern) bereitstellen kann.
 * GIT für Organization und Verwaltung von Dokumenten ([siehe](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/GITHUB))
 * Mögliches Gruppenwiki [siehe](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/Overview)
 
+# Praktische Beispiel
+* Herunterladen des Repositories
+* Update a file
+
 
 
