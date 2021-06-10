@@ -8,19 +8,11 @@ zentral verwalten und (gruppenintern) bereitstellen kann.
 * Versionskontrolle
 * Bug/Issue tracking
 
+#Lösung
 
-Getting Started
-	Was ist GIT?
-		GIT ist ein netzbasierter Dienst zur Versionsverwaltung für Software-Entwicklungsprojekte.
-		Ähnliche Dienste sind GitLab, GitHub, Bitbucket 
-		Repro
-		Einführung?
-		PULL, Commit und Push?
-		Architekture
-		Datentransfer
-		
-	Was ist Wiki?
-		MARKUP
+
+* WIKI für Wissensmanagement ([siehe](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/WIKI))
+* GIT für Organization und Verwaltung von Dokumenten ([siehe](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/GITHUB))
 * [GROUP](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/Overview)
 
 
