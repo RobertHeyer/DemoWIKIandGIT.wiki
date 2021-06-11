@@ -1,5 +1,5 @@
 * LINKS und Getting Started
-   * About the Group WIKI[WIKI](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/WIKI)
+   * About the Group[WIKI](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/WIKI)
    * About the Group GIT and how to get access [GIT](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/GITHUB)
    * MAINTENANCE, Sicherheit  WIKI und GIT [goto](https://github.com/RobertHeyer/DemoWIKIandGIT/wiki/Umsetzung)
    * Zugang Drucker
@@ -63,6 +63,7 @@
    * LINK PAST4
    * LINK KRONA
    * CHORD PACKAGE
+   * Evenness/Richness
 * Öffentlichkeitsarbeit und Soziales
    * Lange Nacht der Wissenschaft
    * Campusdays
